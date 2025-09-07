@@ -3,26 +3,7 @@
 
 This is a highly intelligent resume screening tool that uses **TF-IDF (Term Frequency-Inverse Document Frequency)** and **Cosine Similarity** to automatically match and rank candidate resumes against a given job description. The solution includes a user-friendly **Streamlit web interface**, making it easy for recruiters and HR professionals to assess resume-job fit without manual scanning.
 
----
 
-This intelligently developed AI-powered resume screening model which I built for seamless recruitment of talents and exceptionally seasoned individuals can be accessed live on streamlit [Here](https://screenresume.streamlit.app/)
-
----
-
-## 📬 Author
-
-**Gbenga Kajola**
-
-[LinkedIn](https://www.linkedin.com/in/kajolagbenga)
-
-[Certified_Data_Scientist](https://www.datacamp.com/certificate/DSA0012312825030)
-
-[Certified_Data_Analyst](https://www.datacamp.com/certificate/DAA0018583322187)
-
-[Certified_SQL_Database_Programmer](https://www.datacamp.com/certificate/SQA0019722049554)
-
-
----
 
 ## 🚀 Features
 
@@ -110,11 +91,3 @@ pip install streamlit pandas numpy scikit-learn PyPDF2 docx2txt
 ```bash
 streamlit run app.py
 ```
-
----
-
-## 🏁 License
-
-MIT License – feel free to use and customize this for your business or learning projects.
-
----
